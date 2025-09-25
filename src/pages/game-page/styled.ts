@@ -1,7 +1,6 @@
 import styled from "styled-components";
 
 export const DIVGamePage = styled.div`
-
     .bg{
         background-color: #bbbcea;
         padding: 2rem;
@@ -29,7 +28,7 @@ export const DIVGamePage = styled.div`
     &[data-cols="6"] .container:nth-of-type(2){ max-width: 720px; }
 `;
 
-export const ResponsiveImage = styled.div`
+export const ResponsiveStyles = styled.div`
     @media (min-width: 576px) {
         
     }

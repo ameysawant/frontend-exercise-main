@@ -1,12 +1,8 @@
 import styled from "styled-components";
 
 export const DIVStartPage = styled.div`
-       display: flex;
-    //flex: 1 1 0; // this means flex-grow: 1, flex-shrink: 1, flex-basis: 0px
-    flex: 1; // this means flex-grow: 1, flex-shrink: 1, flex-basis: 0px
-    // flex-grow: 1;
-    // flex-shrink: 1;
-    // flex-basis: 0px;
+    display: flex;
+    flex: 1;
     justify-content: center;
     align-items: center;
 
@@ -19,7 +15,7 @@ export const DIVStartPage = styled.div`
     }
 `;
 
-export const ResponsiveImage = styled.div`
+export const ResponsiveStyles = styled.div`
     @media (min-width: 576px) {
         
     }
